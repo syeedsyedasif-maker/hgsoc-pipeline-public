@@ -1,0 +1,16 @@
+Warning messages:
+1: package ‘data.table’ was built under R version 4.3.3 
+2: package ‘speckle’ was built under R version 4.3.2 
+3: package ‘limma’ was built under R version 4.3.3 
+Warning message:
+package ‘yaml’ was built under R version 4.3.3 
+==========================================================================
+  07_composition.R — composition (plan s6.6 + D6, D8)   [profile: real | seed: 1000 | threads: 1]
+==========================================================================
+  - run mode: TRUE_LABELS | outputs -> results/07_composition 
+  - treatment-naive: 21761 cells, 11 samples (resistant 7, sensitive 4) 
+Performing logit transformation of proportions
+group variable has 2 levels, t-tests will be performed
+Performing logit transformation of proportions
+  - sessionInfo -> results/07_composition/07_sessionInfo.txt 
+  - done: primary and site-adjusted tables written (16 rows each); statistics not printed 

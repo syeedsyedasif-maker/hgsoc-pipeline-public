@@ -1,0 +1,14 @@
+patient_id,sample,pfi_group,baseline_site,total_caf_cells,total_cells,total_caf_prop,note,run_mode
+EOC1005,EOC1005_primary_Peritoneum,resistant,peritoneum,133,3071,0.0433083686095734,"D8(c): descriptive only, no test",TRUE_LABELS
+EOC136,EOC136_primary_Mesentery,sensitive,other,904,2501,0.361455417832867,"D8(c): descriptive only, no test",TRUE_LABELS
+EOC153,EOC153_primary_Omentum,sensitive,other,91,1380,0.0659420289855073,"D8(c): descriptive only, no test",TRUE_LABELS
+EOC227,EOC227_primary_Omentum,sensitive,other,7,2178,0.00321395775941231,"D8(c): descriptive only, no test",TRUE_LABELS
+EOC3,EOC3_primary_Peritoneum,resistant,peritoneum,57,3142,0.0181413112667091,"D8(c): descriptive only, no test",TRUE_LABELS
+EOC349,EOC349_primary_Peritoneum,resistant,peritoneum,25,1483,0.016857720836143,"D8(c): descriptive only, no test",TRUE_LABELS
+EOC372,EOC372_primary_Peritoneum,sensitive,peritoneum,77,711,0.108298171589311,"D8(c): descriptive only, no test",TRUE_LABELS
+EOC443,EOC443_primary_Omentum,resistant,other,305,2122,0.14373232799246,"D8(c): descriptive only, no test",TRUE_LABELS
+EOC540,EOC540_primary_Omentum,resistant,other,133,1921,0.0692347735554399,"D8(c): descriptive only, no test",TRUE_LABELS
+EOC733,EOC733_primary_Peritoneum,resistant,peritoneum,2,1742,0.00114810562571757,"D8(c): descriptive only, no test",TRUE_LABELS
+EOC87,EOC87_primary_Peritoneum,resistant,peritoneum,40,1510,0.0264900662251656,"D8(c): descriptive only, no test",TRUE_LABELS
+group_median,,resistant,,,,0.0264900662251656,"D8(c): descriptive only, no test",TRUE_LABELS
+group_median,,sensitive,,,,0.087120100287409,"D8(c): descriptive only, no test",TRUE_LABELS
