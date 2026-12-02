@@ -221,3 +221,16 @@ real:
     robust:       true               # speckle::propeller default
     trend:        false              # speckle::propeller default
     caf_types:    [CAF-1, CAF-2, CAF-3]   # D8(c), descriptive only
+
+  # ---- Stage 08: TCGA-OV literature-set tests (plan s7; DEVIATIONS.md D7, D7a) ----
+  tcga:
+    counts:        ../tcga_bulk_data/gene_count_matrix.tsv
+    clinical_dir:  ../tcga_bulk_data/clinical_2026-12-02          # D7a sources, see SOURCES.txt
+    cdr_file:      TCGA-CDR-SupplementalTableS1.xlsx              # PFI, PFI.time, age, clinical stage
+    platinum_file: TCGA-OV-Clinical-Table_S1.2.xlsx               # PlatinumStatus (TCGA 2011)
+    residual_file: nationwidechildrens.org_clinical_patient_ov.txt  # residual_disease_largest_nodule
+    genesets:      cisplatin_response_genes_HGSOC.json
+    sets:          [cheon2014_collagen, resistance_up_intrinsic]  # D7
+    min_set_genes: 5               # plan s3
+    alpha:         0.05            # plan s4
+    out_dir:       results/08_tcga
