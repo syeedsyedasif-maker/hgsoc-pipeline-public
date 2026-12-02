@@ -209,3 +209,15 @@ real:
     genelevel_only_sets: [matrix_CAF, sensitivity_up, partial_EMT_Xu2022]  # plan s6.3 / deviation 3
     freezing_discordant: [EOC1005, EOC3]                      # D4
     site_matched: [EOC153, EOC227, EOC372, EOC443, EOC540]    # D5(a)
+
+  # ---- Stage 07: cell-type composition (plan s6.6; DEVIATIONS.md D6, D8) -------
+  composition:
+    cellinfo:     ../GSE165897_cellInfo_HGSOC.tsv.gz   # D6: all 51,786 author-labelled cells
+    labels:       metadata/gse165897_labels.csv
+    sample_flags: metadata/gse165897_sample_flags.csv
+    out_dir:      results/07_composition
+    timepoint:    treatment-naive    # D6
+    transform:    logit              # plan s6.6
+    robust:       true               # speckle::propeller default
+    trend:        false              # speckle::propeller default
+    caf_types:    [CAF-1, CAF-2, CAF-3]   # D8(c), descriptive only
