@@ -1,0 +1,7 @@
+There were 17 warnings (use warnings() to see them)
+Warning message:
+package ‘yaml’ was built under R version 4.3.3 
+  - UMAP: 42126 cells; PCA dims used: 20 
+  - set scores: P1 9, P2 11 
+  - inferCNV export: 3254 cells x 143 windows 
+  - sessionInfo -> results/cc7_exports/cc7_sessionInfo.txt 
