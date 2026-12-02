@@ -30,6 +30,10 @@ need <- function(p) !requireNamespace(p, quietly = TRUE)
 for (p in cran_pkgs) if (need(p)) install.packages(p)
 for (p in bioc_pkgs) if (need(p)) BiocManager::install(p, ask = FALSE, update = FALSE)
 
+# ESTIMATE (Yoshihara et al., 2013) for the TCGA-OV sensitivity analysis; R-Forge only.
+# Added 2 December 2026 (CC3); installed version 1.0.13.
+if (need("estimate")) install.packages("estimate", repos = "https://r-forge.r-project.org")
+
 # 3. OPTIONAL primary tools (opt in via INSTALL_OPTIONAL=1) -------------------
 # This is the TESTED recipe (R 4.3.1 + Rtools43 + JAGS 4.3.2 on Windows).
 if (Sys.getenv("INSTALL_OPTIONAL") == "1") {

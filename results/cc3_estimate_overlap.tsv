@@ -1,0 +1,5 @@
+gene_set	n_set	estimate_signature	n_estimate	n_overlap	overlap_genes
+cheon2014_collagen	10	StromalSignature	141	1	THBS2
+cheon2014_collagen	10	ImmuneSignature	141	0	
+resistance_up_intrinsic	14	StromalSignature	141	0	
+resistance_up_intrinsic	14	ImmuneSignature	141	0	
