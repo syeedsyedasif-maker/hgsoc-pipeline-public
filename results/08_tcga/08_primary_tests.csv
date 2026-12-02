@@ -1,0 +1,5 @@
+gene_set,outcome,measure,n,events,estimate,ci_low,ci_high,p,covariates,p_holm,positive,analysis,run_mode
+cheon2014_collagen,platinum,OR (resistant v sensitive) per SD,217,68,0.987327339357759,0.73680985677144,1.32302149066616,0.931935319551503,age + stage_iv + suboptimal,1,FALSE,"primary (plan s7, D7, D7a)",TRUE_LABELS
+cheon2014_collagen,pfs,HR (progression) per SD,377,276,1.03074698320959,0.912174515047578,1.16473254390391,0.627180510544708,age + stage_iv + suboptimal,1,FALSE,"primary (plan s7, D7, D7a)",TRUE_LABELS
+resistance_up_intrinsic,platinum,OR (resistant v sensitive) per SD,217,68,0.823149520766955,0.614112039934465,1.10334123006475,0.192898184109139,age + stage_iv + suboptimal,0.771592736436555,FALSE,"primary (plan s7, D7, D7a)",TRUE_LABELS
+resistance_up_intrinsic,pfs,HR (progression) per SD,377,276,0.987121452019103,0.876189415136135,1.11209830226596,0.831235329652149,age + stage_iv + suboptimal,1,FALSE,"primary (plan s7, D7, D7a)",TRUE_LABELS

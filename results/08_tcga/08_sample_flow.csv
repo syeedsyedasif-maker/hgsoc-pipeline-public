@@ -1,0 +1,9 @@
+step,n_patients,run_mode
+GDC STAR count columns (all sample types),434,TRUE_LABELS
+sample type 01 (primary tumour) columns,427,TRUE_LABELS
+patients with a primary tumour (one column each),426,TRUE_LABELS
+"  with age, stage and residual disease",378,TRUE_LABELS
+platinum: resistant or sensitive (too early/missing excluded),235,TRUE_LABELS
+platinum: analysed (complete case),217,TRUE_LABELS
+PFS: PFI and PFI.time available (time > 0),424,TRUE_LABELS
+PFS: analysed (complete case),377,TRUE_LABELS

@@ -1,0 +1,38 @@
+Warning messages:
+1: package ‘data.table’ was built under R version 4.3.3 
+2: package ‘survival’ was built under R version 4.3.3 
+3: package ‘GSVA’ was built under R version 4.3.3 
+4: package ‘edgeR’ was built under R version 4.3.3 
+5: package ‘limma’ was built under R version 4.3.3 
+6: package ‘jsonlite’ was built under R version 4.3.3 
+Warning message:
+package ‘yaml’ was built under R version 4.3.3 
+Warning messages:
+1: package ‘SingleCellExperiment’ was built under R version 4.3.2 
+2: package ‘SummarizedExperiment’ was built under R version 4.3.2 
+3: package ‘MatrixGenerics’ was built under R version 4.3.3 
+4: package ‘matrixStats’ was built under R version 4.3.3 
+5: package ‘GenomicRanges’ was built under R version 4.3.3 
+6: package ‘BiocGenerics’ was built under R version 4.3.2 
+7: package ‘S4Vectors’ was built under R version 4.3.3 
+8: package ‘IRanges’ was built under R version 4.3.3 
+9: package ‘GenomeInfoDb’ was built under R version 4.3.2 
+10: package ‘Biobase’ was built under R version 4.3.3 
+==========================================================================
+  08_tcga_validation.R — TCGA-OV literature-set tests (plan s7 + D7, D7a)   [profile: real | seed: 1000 | threads: 1]
+==========================================================================
+  - run mode: TRUE_LABELS | outputs -> results/08_tcga 
+  - GDC STAR count columns (all sample types)                      434 
+  - sample type 01 (primary tumour) columns                        427 
+  - patients with a primary tumour (one column each)               426 
+
+  harmonize_bulk_to_symbols: 24432 of 60660 TCGA genes dropped (no ENSEMBL->SYMBOL mapping)
+New names:
+• `` -> `...1`
+  -   with age, stage and residual disease                         378 
+  - platinum: resistant or sensitive (too early/missing excluded)  235 
+  - platinum: analysed (complete case)                             217 
+  - PFS: PFI and PFI.time available (time > 0)                     424 
+  - PFS: analysed (complete case)                                  377 
+  - sessionInfo -> results/08_tcga/08_sessionInfo.txt 
+  - done: 4 primary tests written; statistics not printed 
